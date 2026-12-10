@@ -3,7 +3,7 @@
  "package": "lionguard",
  "version": "1.0.0",
  "title": "مكتبة lionguard للغة APL",
- "description": "مكتبة lionguard للغة APL. كلمات عربية للغة APL تلف حزمة lionguard.",
+ "description": "حماية وكلاء الذكاء الاصطناعي بأسماء عربية: التحقق من الترخيص وتحميل الإعداد.",
  "entry": "lionguard_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
